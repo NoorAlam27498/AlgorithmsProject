@@ -1,0 +1,52 @@
+{
+    "nodes": [
+        {"id": 0, "demand": 0, "priority": 0},
+        {"id": 1, "demand": 4, "priority": 7},
+        {"id": 2, "demand": 3, "priority": 2},
+        {"id": 3, "demand": 1, "priority": 8},
+        {"id": 4, "demand": 5, "priority": 6},
+        {"id": 5, "demand": 2, "priority": 4},
+        {"id": 6, "demand": 6, "priority": 9},
+        {"id": 7, "demand": 3, "priority": 5},
+        {"id": 8, "demand": 2, "priority": 3},
+        {"id": 9, "demand": 4, "priority": 4},
+        {"id": 10, "demand": 3, "priority": 6},
+        {"id": 11, "demand": 5, "priority": 7},
+        {"id": 12, "demand": 1, "priority": 2},
+        {"id": 13, "demand": 4, "priority": 9},
+        {"id": 14, "demand": 2, "priority": 5},
+        {"id": 15, "demand": 3, "priority": 3},
+        {"id": 16, "demand": 6, "priority": 8},
+        {"id": 17, "demand": 2, "priority": 4},
+        {"id": 18, "demand": 5, "priority": 6},
+        {"id": 19, "demand": 1, "priority": 3}
+    ],
+
+    "edges": [
+        {"u": 0, "v": 1, "cost": 8, "reliability": 0.88},
+        {"u": 0, "v": 2, "cost": 12, "reliability": 0.92},
+        {"u": 1, "v": 3, "cost": 7, "reliability": 0.75},
+        {"u": 2, "v": 4, "cost": 10, "reliability": 0.83},
+        {"u": 3, "v": 5, "cost": 5, "reliability": 0.91},
+        {"u": 4, "v": 6, "cost": 9, "reliability": 0.78},
+        {"u": 5, "v": 7, "cost": 6, "reliability": 0.95},
+        {"u": 6, "v": 8, "cost": 13, "reliability": 0.82},
+        {"u": 7, "v": 9, "cost": 4, "reliability": 0.89},
+        {"u": 8, "v": 10, "cost": 11, "reliability": 0.93},
+        {"u": 9, "v": 11, "cost": 3, "reliability": 0.84},
+        {"u": 10, "v": 12, "cost": 8, "reliability": 0.77},
+        {"u": 11, "v": 13, "cost": 7, "reliability": 0.90},
+        {"u": 12, "v": 14, "cost": 11, "reliability": 0.88},
+        {"u": 13, "v": 15, "cost": 4, "reliability": 0.79},
+        {"u": 14, "v": 16, "cost": 10, "reliability": 0.93},
+        {"u": 15, "v": 17, "cost": 12, "reliability": 0.85},
+        {"u": 16, "v": 18, "cost": 9, "reliability": 0.87},
+        {"u": 17, "v": 19, "cost": 6, "reliability": 0.81}
+    ],
+
+    "vehicles": [
+        {"id": 1, "capacity": 12},
+        {"id": 2, "capacity": 15},
+        {"id": 3, "capacity": 10}
+    ]
+}
